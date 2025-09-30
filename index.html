@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Altamash Shaikh | Web Developer Portfolio</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#home" class="logo">MyPortfolio.</a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-text">
+                <h1>Hello, I'm Altamash Shaikh</h1>
+                <p>A Passionate <span id="typing-effect"></span></p>
+                <a href="#contact" class="btn">Get in Touch</a>
+            </div>
+        </section>
+
+        <section id="about" class="content-section">
+            <h2>About Me</h2>
+            <div class="about-container">
+                
+                <img src="alt.jpg" alt="Altamash Shaikh" class="profile-pic">
+                <p>
+                    I'm a budding web developer with a strong foundation in front-end and back-end technologies. My journey began with the fundamentals of HTML, CSS, and JavaScript, and I'm constantly exploring new tools and frameworks to build better, more interactive web experiences. This portfolio showcases the skills and projects I've developed based on my curriculum.
+                </p>
+            </div>
+        </section>
+
+        <section id="skills" class="content-section">
+            <h2>My Skills 🛠️</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML5</h3>
+                    <p>Semantic markup, Forms, Tables, Page Structure.</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS3</h3>
+                    <p>Box Model, Flexbox, Media Queries, Shadows.</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+                    <p>DOM Manipulation, Event Handling, Validation.</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-bootstrap"></i>
+                    <h3>Bootstrap</h3>
+                    <p>Responsive Layouts and UI Components.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="content-section">
+            <h2>My Projects 📂</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="logo.png" alt="Project One Screenshot">
+                    <div class="project-info">
+                        <h3>Gym Management System</h3>
+                        <p>A robust and user-friendly desktop application designed to streamline the daily operations of a fitness center. This system provides an intuitive interface for gym staff to manage members, trainers, payments, and schedules efficiently.</p>
+                        <a href="https://github.com/khizer08/Gym_Management" class="btn-secondary">View Code <i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                 <div class="project-card">
+                    <img src="photo2.jpg" alt="Project Three Screenshot">
+                    <div class="project-info">
+                        <h3>Secure E-Voting System</h3>
+                        <p>A modern, secure, and reliable web-based platform designed to conduct online elections with integrity and transparency. This system ensures that every vote is cast and counted securely, preventing unauthorized access and voter fraud.This Secure E-Voting System offers a comprehensive suite of features for transparent and reliable online elections. The platform includes a powerful admin panel for complete election control, secure user management of candidates and voters, and monitoring of live graphical results. For voters, it provides a secure and anonymous experience with unique logins, clear candidate profiles, and a simple, one-click voting process. Core security measures like data encryption and a strict "one voter, one vote" policy ensure the integrity and privacy of the entire election.</p>
+                        <a href="https://github.com/Altamash-Shaikh07/Workingproject.git" class="btn-secondary">View Code <i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="content-section">
+            <h2>Contact Me ✉️</h2>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required placeholder="e.g., Jane Doe">
+                    <small class="error-message"></small>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="e.g., jane.doe@example.com">
+                    <small class="error-message"></small>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Your message here..."></textarea>
+                    <small class="error-message"></small>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; <span id="current-year"></span> Altamash Shaikh. All rights reserved.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
